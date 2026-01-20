@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deguito Exercise</title>
+
+    <style>
+        *{
+            width: 60%;
+            margin: auto;
+            text-align: justify;
+            background-color: rgb(213, 255, 202);
+        }
+
+        h1, p{
+            margin-top: 20px;
+            margin-bottom: 20px;
+        }
+
+        h1{
+            margin-top: 25px;
+            margin-bottom: 100px;
+        }
+
+        main, h1, p{
+            background-color: white;
+            padding: 5px;
+        }
+
+    </style>
+</head>
+
+<body  onload="task1()">
+    <main>
+        <h1>Deguito Exercise</h1>
+        <p id="p1" onmouseover="task2n3(this)" onmouseout="task2n3p2(this)" >Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore
+            magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
+            consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
+            pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est
+            laborum.</p>
+
+        <p id="p2" ondblclick="task4()">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore
+            magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
+            consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
+            pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est
+            laborum.</p>
+        
+        <p id="p3">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore
+            magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
+            consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
+            pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est
+            laborum.</p>
+        
+        <p id="p4" oncopy="task5()">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore
+            magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
+            consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
+            pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est
+            laborum.</p>
+    </main>
+
+</body>
+
+<script>
+    function task1(){
+        alert("Welcome to my page!");
+    }
+
+    function task2n3(x){
+        x.style.backgroundColor = "lightblue";
+        p3.style.backgroundColor = "pink";
+    }
+
+    function task2n3p2(x){
+        x.style.backgroundColor = "white";
+        p3.style.backgroundColor = "white";
+    }
+
+    function task4(){
+        alert("You double clicked the 2nd paragraph!");
+    }
+
+    function task5(){
+        alert("You copied the fourth paragraph!");
+    }
+
+    
+
+        
+    </script>
+
+</html>
